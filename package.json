@@ -7,7 +7,8 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "smoke:nvidia": "ts-node prompts/smoke_test_nvidia_api.ts"
   },
   "repository": {
     "type": "git",
@@ -20,5 +21,10 @@
   "bugs": {
     "url": "https://github.com/SidPalVDS/QA-AI-agent/issues"
   },
-  "homepage": "https://github.com/SidPalVDS/QA-AI-agent#readme"
+  "homepage": "https://github.com/SidPalVDS/QA-AI-agent#readme",
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
 }
