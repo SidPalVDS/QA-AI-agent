@@ -1,3 +1,6 @@
+import dotenv from 'dotenv';
+dotenv.config();
+
 async function main(): Promise<void> {
   const apiKey = process.env.NVIDIA_API_KEY;
   if (!apiKey) {
@@ -6,8 +9,9 @@ async function main(): Promise<void> {
   }
 
   const url = "https://integrate.api.nvidia.com/v1/chat/completions";
+  const model = process.env.NVIDIA_MODEL ?? "nvidia/llama-3.1-nemotron-70b-instruct";
   const payload = {
-    model: "nvidia/llama-3.1-nemotron-70b-instruct",
+    model,
     messages: [
       { role: "user", content: "Reply with exactly the word: connected" },
     ],
